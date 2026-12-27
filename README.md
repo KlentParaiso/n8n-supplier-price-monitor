@@ -110,11 +110,17 @@ Results from testing with the sample files in [`data/`](data/):
 
 ![n8n workflow with 8 nodes, splitting into a price history branch and an email report branch](screenshots/workflow.png)
 
-<!-- Uncomment each line after adding the image to the screenshots folder.
-![Email report](screenshots/email-report.png)
-![Price history sheet](screenshots/price-history.png)
-![Master price list sheet](screenshots/master-price-list.png)
--->
+**Email report**
+
+![Email report with summary counts and the top 10 price increases](screenshots/email-report.png)
+
+**Price history** (the `record_id` column is hidden in this view)
+
+![Price history sheet showing old and new prices, percentage change, status, and flag](screenshots/price-history.png)
+
+**Master price list**
+
+![Master price list sheet with SKU, product name, and price](screenshots/master-price-list.png)
 
 ## Setup Instructions
 
