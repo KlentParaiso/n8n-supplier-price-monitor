@@ -1,0 +1,15 @@
+# Raw n8n exports (contain credential IDs, emails and spreadsheet IDs)
+/*.json
+*.raw.json
+private/
+
+# Secrets
+.env
+.env.*
+credentials*.json
+client_secret*.json
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
