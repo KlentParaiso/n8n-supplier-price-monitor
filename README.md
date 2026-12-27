@@ -106,10 +106,11 @@ Results from testing with the sample files in [`data/`](data/):
 
 ## Screenshots
 
-Screenshots will be added here.
+**n8n workflow**
+
+![n8n workflow with 8 nodes, splitting into a price history branch and an email report branch](screenshots/workflow.png)
 
 <!-- Uncomment each line after adding the image to the screenshots folder.
-![n8n workflow](screenshots/workflow.png)
 ![Email report](screenshots/email-report.png)
 ![Price history sheet](screenshots/price-history.png)
 ![Master price list sheet](screenshots/master-price-list.png)
